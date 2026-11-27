@@ -1,0 +1,135 @@
+/* Sección Experiencia y botón de CV (complementa styles.css) */
+
+.cv-button {
+    width: auto;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 18px;
+    font-weight: 700;
+}
+
+.experience-card {
+    padding: 28px;
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius);
+    background: rgba(16, 23, 37, 0.78);
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.18);
+}
+
+.experience-header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 8px 24px;
+}
+
+.experience-header h3 {
+    margin: 0;
+    font-size: 1.35rem;
+    line-height: 1.25;
+    letter-spacing: 0;
+}
+
+.experience-company {
+    margin: 6px 0 0;
+    color: var(--cyan);
+    font-weight: 700;
+}
+
+.experience-date {
+    padding: 4px 12px;
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.experience-summary {
+    margin: 18px 0 0;
+    color: var(--soft);
+}
+
+.experience-summary strong {
+    color: var(--text);
+}
+
+.experience-metrics {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+    margin: 22px 0 0;
+}
+
+.experience-metrics div {
+    padding: 14px 16px;
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background: rgba(8, 11, 18, 0.55);
+}
+
+.experience-metrics dt {
+    color: var(--text);
+    font-size: 1.6rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.experience-metrics dd {
+    margin: 4px 0 0;
+    color: var(--muted);
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.experience-list {
+    display: grid;
+    gap: 10px;
+    margin: 24px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.experience-list li {
+    position: relative;
+    padding-left: 22px;
+    color: var(--muted);
+}
+
+.experience-list li::before {
+    content: "";
+    position: absolute;
+    left: 4px;
+    top: 0.62em;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--accent);
+}
+
+.experience-list strong {
+    color: var(--soft);
+}
+
+.experience-card .project-tech-list {
+    margin-top: 24px;
+    padding-top: 0;
+}
+
+@media (max-width: 720px) {
+    .experience-card {
+        padding: 22px;
+    }
+
+    .experience-metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .experience-card .project-tech-list li {
+        white-space: normal;
+    }
+}

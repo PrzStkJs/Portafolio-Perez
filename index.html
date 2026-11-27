@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio de Jesús Pérez, estudiante de Ingeniería de Software con IA enfocado en backend, Java, Spring Boot, PHP y Laravel.">
-    <title>Jesús Pérez | Backend & Software</title>
+    <meta name="description" content="Portafolio de Jesús Pérez, Backend Developer con Java, Spring Boot y Python. Diseño y despliegue de un ERP corporativo en producción, APIs seguras y Machine Learning aplicado.">
+    <title>Jesús Pérez | Backend Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23080b12'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='23' font-weight='700' fill='%232dd4bf'%3EJP%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="experience.css">
 </head>
 <body>
     <header class="site-header">
@@ -24,6 +25,7 @@
 
             <ul class="nav-links">
                 <li><a href="#sobre-mi">Sobre mí</a></li>
+                <li><a href="#experiencia">Experiencia</a></li>
                 <li><a href="#tecnologias">Stack</a></li>
                 <li><a href="#proyectos">Proyectos</a></li>
                 <li><a href="#formacion">Formación</a></li>
@@ -34,11 +36,11 @@
     <main>
         <section id="inicio" class="hero" aria-labelledby="hero-title">
             <div class="hero-content">
-                <p class="eyebrow">Backend · Java · Bases de datos · IA aplicada</p>
+                <p class="eyebrow">Java · Spring Boot · Python · Arquitectura de software</p>
                 <h1 id="hero-title">Jesús Pérez</h1>
-                <h2>Estudiante de Ingeniería de Software con Inteligencia Artificial</h2>
+                <h2>Backend Developer</h2>
                 <p class="hero-copy">
-                    Construyo soluciones backend con foco en APIs seguras, arquitectura clara y datos bien modelados para productos SaaS, banca y gestión institucional.
+                    Diseño y llevo a producción sistemas backend que reemplazan procesos manuales por software seguro, auditable y con datos bien modelados: ERP corporativo, SaaS multiempresa y banca.
                 </p>
 
                 <div class="contact-actions" aria-label="Enlaces de contacto">
@@ -48,12 +50,12 @@
                     <a class="icon-button" id="github-link" href="https://github.com/PrzStkJs" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">
                         <i class="fa-brands fa-github" aria-hidden="true"></i>
                     </a>
-                    <a class="icon-button" id="linkedin-link" href="https://www.linkedin.com/in/alexander-perez-b154683b1?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" aria-label="Abrir LinkedIn">
-        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
-    </a>
-    <a class="icon-button" href="Cv_Jesus_Alexander_Perez.pdf" download="Cv_Jesus_Alexander_Perez.pdf" aria-label="Descargar CV" style="width: auto; padding: 0 16px; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: bold;">
-        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> CV
-    </a>
+                    <a class="icon-button" id="linkedin-link" href="https://www.linkedin.com/in/alexander-perez-b154683b1" target="_blank" rel="noopener noreferrer" aria-label="Abrir LinkedIn">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                    </a>
+                    <a class="icon-button cv-button" href="Cv_Jesus_Alexander_Perez.pdf" download="Cv_Jesus_Alexander_Perez.pdf" aria-label="Descargar CV">
+                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Descargar CV
+                    </a>
                 </div>
             </div>
         </section>
@@ -66,24 +68,74 @@
 
             <div class="about-layout">
                 <p class="about-text">
-                    Soy estudiante de Ingeniería de Software con Inteligencia Artificial, enfocado en el desarrollo backend y la construcción de APIs robustas con Java, Spring Boot y PHP/Laravel. Mi perfil se complementa con el diseño de bases de datos relacionales, Hibernate/JPA, QueryDSL, PostgreSQL, Oracle Database, Docker, Git y fundamentos de seguridad aplicados a sistemas reales. Continúo capacitándome de forma constante, actualmente reforzando bases cloud con Azure Data Fundamentals (DP-900), para crecer con criterio técnico y aportar en equipos que valoran software limpio, seguro y escalable.
+                    Soy desarrollador backend especializado en Java / Spring Boot y Python. Diseñé y llevé a producción el ERP corporativo de una empresa, migrando a un sistema web modular los procesos que operaba en Excel: tesorería, cuentas por pagar, mantenimiento y gestión documental, con analítica predictiva e IA integradas. Trabajo con foco en seguridad, modelado de datos relacionales y despliegue cloud, y sigo formándome en Ingeniería de Software con IA en SENATI.
                 </p>
 
                 <div class="profile-points" aria-label="Fortalezas principales">
                     <div class="profile-point">
-                        <i class="fa-solid fa-code" aria-hidden="true"></i>
-                        <span>Backend con Java, Spring Boot y Laravel</span>
-                    </div>
-                    <div class="profile-point">
-                        <i class="fa-solid fa-database" aria-hidden="true"></i>
-                        <span>Modelado SQL, PostgreSQL y Oracle Database</span>
+                        <i class="fa-solid fa-sitemap" aria-hidden="true"></i>
+                        <span>Arquitectura modular con Java y Spring Boot</span>
                     </div>
                     <div class="profile-point">
                         <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                        <span>RBAC, Spring Security y buenas prácticas</span>
+                        <span>RBAC con permisos granulares y Spring Security</span>
+                    </div>
+                    <div class="profile-point">
+                        <i class="fa-solid fa-database" aria-hidden="true"></i>
+                        <span>Modelado de datos en PostgreSQL y Oracle</span>
+                    </div>
+                    <div class="profile-point">
+                        <i class="fa-solid fa-brain" aria-hidden="true"></i>
+                        <span>Machine Learning y LLMs en producción</span>
                     </div>
                 </div>
             </div>
+        </section>
+
+        <section id="experiencia" class="section" aria-labelledby="experience-title">
+            <div class="section-heading">
+                <p class="eyebrow">Trayectoria</p>
+                <h2 id="experience-title">Experiencia</h2>
+            </div>
+
+            <article class="experience-card">
+                <header class="experience-header">
+                    <div>
+                        <h3>Practicante de Arquitectura y Desarrollo de Software</h3>
+                        <p class="experience-company">QUINA LOUNGE SRL · Lima, Perú</p>
+                    </div>
+                    <span class="experience-date">Ago 2026 – Dic 2026</span>
+                </header>
+
+                <p class="experience-summary">
+                    Responsable técnico del diseño, desarrollo y despliegue de <strong>Quinay Sistemas</strong>, el ERP web corporativo de la empresa.
+                </p>
+
+                <dl class="experience-metrics">
+                    <div><dt>13</dt><dd>módulos</dd></div>
+                    <div><dt>220+</dt><dd>endpoints REST</dd></div>
+                    <div><dt>50+</dt><dd>entidades JPA</dd></div>
+                    <div><dt>ML</dt><dd>en producción</dd></div>
+                </dl>
+
+                <ul class="experience-list">
+                    <li>Diseñé un <strong>monolito modular en Spring Boot / Java 17</strong> que reemplazó las hojas de Excel con las que la empresa gestionaba tesorería, pagos a proveedores, mantenimiento y documentos.</li>
+                    <li>Digitalicé la operación financiera: <strong>Caja Mayor y Caja por Turno</strong> con flujo de aprobaciones y cierres diarios automáticos, y cuadro de pagos a proveedores con importación Excel y reportes PDF.</li>
+                    <li>Definí el modelo de seguridad: <strong>RBAC con permisos granulares por sistema y módulo</strong>, protección CSRF y auditoría de accesos con Spring Security.</li>
+                    <li>Llevé <strong>Machine Learning a producción</strong>: microservicio FastAPI + Docker con un modelo Random Forest que predice la demanda por turno, integrado al ERP junto a un LLM que genera resúmenes ejecutivos.</li>
+                    <li>Desplegué la infraestructura en <strong>Oracle Cloud (OCI)</strong> con Nginx como proxy inverso y credenciales gestionadas por variables de entorno.</li>
+                </ul>
+
+                <ul class="project-tech-list" aria-label="Stack utilizado">
+                    <li><i class="fa-brands fa-java" aria-hidden="true"></i> Java 17</li>
+                    <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Spring Boot</li>
+                    <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Spring Security</li>
+                    <li><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</li>
+                    <li><i class="fa-brands fa-python" aria-hidden="true"></i> FastAPI</li>
+                    <li><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</li>
+                    <li><i class="fa-solid fa-cloud" aria-hidden="true"></i> Oracle Cloud</li>
+                </ul>
+            </article>
         </section>
 
         <section id="tecnologias" class="section" aria-labelledby="tech-title">
@@ -112,6 +164,7 @@
                         <div class="tech-icon"><i class="devicon-php-plain colored" aria-hidden="true"></i><span>PHP</span></div>
                         <div class="tech-icon"><i class="devicon-laravel-original colored" aria-hidden="true"></i><span>Laravel</span></div>
                         <div class="tech-icon"><i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span></div>
+                        <div class="tech-icon"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i><span>FastAPI</span></div>
                         <div class="tech-icon"><i class="devicon-maven-plain colored" aria-hidden="true"></i><span>Maven</span></div>
                         <div class="tech-icon"><i class="devicon-hibernate-plain colored" aria-hidden="true"></i><span>Hibernate</span></div>
                     </div>
@@ -128,11 +181,21 @@
                 </article>
 
                 <article class="tech-group">
+                    <h3>Cloud y DevOps</h3>
+                    <div class="tech-icons" aria-label="Cloud y DevOps">
+                        <div class="tech-icon"><i class="devicon-oracle-original colored" aria-hidden="true"></i><span>Oracle Cloud</span></div>
+                        <div class="tech-icon"><i class="devicon-docker-plain colored" aria-hidden="true"></i><span>Docker</span></div>
+                        <div class="tech-icon"><i class="devicon-nginx-original colored" aria-hidden="true"></i><span>Nginx</span></div>
+                        <div class="tech-icon"><i class="devicon-supabase-plain colored" aria-hidden="true"></i><span>Supabase</span></div>
+                        <div class="tech-icon"><i class="devicon-linux-plain" aria-hidden="true"></i><span>Linux</span></div>
+                    </div>
+                </article>
+
+                <article class="tech-group">
                     <h3>Herramientas y Arquitectura</h3>
                     <div class="tech-icons" aria-label="Herramientas de desarrollo">
                         <div class="tech-icon"><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></div>
                         <div class="tech-icon"><i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span></div>
-                        <div class="tech-icon"><i class="devicon-docker-plain colored" aria-hidden="true"></i><span>Docker</span></div>
                         <div class="tech-icon"><i class="devicon-postman-plain colored" aria-hidden="true"></i><span>Postman</span></div>
                         <div class="tech-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i><span>UML</span></div>
                         <div class="tech-icon"><i class="devicon-swagger-plain colored" aria-hidden="true"></i><span>Swagger</span></div>
@@ -209,11 +272,11 @@
                 </article>
                 <article class="education-item">
                     <span>Certificaciones</span>
-                    <h3>Oracle y Java</h3>
-                    <p>Database Design & Foundations y Java Fundamentals.</p>
+                    <h3>Oracle y Red Hat</h3>
+                    <p>Database Design &amp; Foundations, Java Fundamentals y Red Hat System Administration.</p>
                 </article>
                 <article class="education-item">
-                    <span>Preparacion</span>
+                    <span>En preparación</span>
                     <h3>Microsoft Azure DP-900</h3>
                     <p>Fundamentos de datos en la nube y servicios de Azure.</p>
                 </article>
