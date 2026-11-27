@@ -1,13 +1,4 @@
-/* Sección Experiencia y botón de CV (complementa styles.css) */
-
-.cv-button {
-    width: auto;
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 0 18px;
-    font-weight: 700;
-}
+/* Sección Experiencia (complementa styles.css) */
 
 .experience-card {
     padding: 28px;

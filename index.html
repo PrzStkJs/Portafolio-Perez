@@ -3,17 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portafolio de Jesús Pérez, Backend Developer con Java, Spring Boot y Python. Diseño y despliegue de un ERP corporativo en producción, APIs seguras y Machine Learning aplicado.">
+    <meta name="description" content="Portafolio de Jesús Pérez, Backend Developer con Java, Spring Boot y Python. Casos de estudio: ERP corporativo en producción, SaaS multiempresa, API bancaria y control de accesos.">
     <title>Jesús Pérez | Backend Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23080b12'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Arial' font-size='23' font-weight='700' fill='%232dd4bf'%3EJP%3C/text%3E%3C/svg%3E">
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="experience.css">
+    <link rel="stylesheet" href="styles.css?v=2">
+    <link rel="stylesheet" href="experience.css?v=2">
+    <link rel="stylesheet" href="case-studies.css?v=2">
+    <link rel="stylesheet" href="stack-contact.css?v=2">
 </head>
 <body>
     <header class="site-header">
@@ -24,11 +26,10 @@
             </a>
 
             <ul class="nav-links">
-                <li><a href="#sobre-mi">Sobre mí</a></li>
                 <li><a href="#experiencia">Experiencia</a></li>
+                <li><a href="#casos">Casos de estudio</a></li>
                 <li><a href="#tecnologias">Stack</a></li>
-                <li><a href="#proyectos">Proyectos</a></li>
-                <li><a href="#formacion">Formación</a></li>
+                <li><a href="#contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
@@ -40,55 +41,37 @@
                 <h1 id="hero-title">Jesús Pérez</h1>
                 <h2>Backend Developer</h2>
                 <p class="hero-copy">
-                    Diseño y llevo a producción sistemas backend que reemplazan procesos manuales por software seguro, auditable y con datos bien modelados: ERP corporativo, SaaS multiempresa y banca.
+                    Diseño y llevo a producción sistemas backend que reemplazan procesos manuales por software seguro, auditable y con datos bien modelados.
                 </p>
+
+                <div class="hero-cta">
+                    <a class="btn btn-primary" href="#casos">
+                        <i class="fa-solid fa-folder-open" aria-hidden="true"></i>
+                        Ver casos de estudio
+                    </a>
+                    <a class="btn btn-secondary" href="Cv_Jesus_Alexander_Perez.pdf" download="Cv_Jesus_Alexander_Perez.pdf">
+                        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                        Descargar CV
+                    </a>
+                </div>
 
                 <div class="contact-actions" aria-label="Enlaces de contacto">
-                    <button class="icon-button" id="copy-email" type="button" aria-label="Copiar correo electrónico">
+                    <button class="icon-button js-copy-email" type="button" aria-label="Copiar correo electrónico">
                         <i class="fa-solid fa-envelope" aria-hidden="true"></i>
                     </button>
-                    <a class="icon-button" id="github-link" href="https://github.com/PrzStkJs" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">
+                    <a class="icon-button" href="https://github.com/PrzStkJs" target="_blank" rel="noopener noreferrer" aria-label="Abrir GitHub">
                         <i class="fa-brands fa-github" aria-hidden="true"></i>
                     </a>
-                    <a class="icon-button" id="linkedin-link" href="https://www.linkedin.com/in/alexander-perez-b154683b1" target="_blank" rel="noopener noreferrer" aria-label="Abrir LinkedIn">
+                    <a class="icon-button" href="https://www.linkedin.com/in/alexander-perez-b154683b1" target="_blank" rel="noopener noreferrer" aria-label="Abrir LinkedIn">
                         <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
                     </a>
-                    <a class="icon-button cv-button" href="Cv_Jesus_Alexander_Perez.pdf" download="Cv_Jesus_Alexander_Perez.pdf" aria-label="Descargar CV">
-                        <i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Descargar CV
-                    </a>
                 </div>
-            </div>
-        </section>
 
-        <section id="sobre-mi" class="section about-section" aria-labelledby="about-title">
-            <div class="section-heading">
-                <p class="eyebrow">Perfil</p>
-                <h2 id="about-title">Sobre mí</h2>
-            </div>
-
-            <div class="about-layout">
-                <p class="about-text">
-                    Soy desarrollador backend especializado en Java / Spring Boot y Python. Diseñé y llevé a producción el ERP corporativo de una empresa, migrando a un sistema web modular los procesos que operaba en Excel: tesorería, cuentas por pagar, mantenimiento y gestión documental, con analítica predictiva e IA integradas. Trabajo con foco en seguridad, modelado de datos relacionales y despliegue cloud, y sigo formándome en Ingeniería de Software con IA en SENATI.
-                </p>
-
-                <div class="profile-points" aria-label="Fortalezas principales">
-                    <div class="profile-point">
-                        <i class="fa-solid fa-sitemap" aria-hidden="true"></i>
-                        <span>Arquitectura modular con Java y Spring Boot</span>
-                    </div>
-                    <div class="profile-point">
-                        <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
-                        <span>RBAC con permisos granulares y Spring Security</span>
-                    </div>
-                    <div class="profile-point">
-                        <i class="fa-solid fa-database" aria-hidden="true"></i>
-                        <span>Modelado de datos en PostgreSQL y Oracle</span>
-                    </div>
-                    <div class="profile-point">
-                        <i class="fa-solid fa-brain" aria-hidden="true"></i>
-                        <span>Machine Learning y LLMs en producción</span>
-                    </div>
-                </div>
+                <dl class="hero-proof" aria-label="Resumen">
+                    <div><dt>1</dt><dd>ERP corporativo en producción</dd></div>
+                    <div><dt>220+</dt><dd>endpoints REST diseñados</dd></div>
+                    <div><dt>4</dt><dd>casos de estudio documentados</dd></div>
+                </dl>
             </div>
         </section>
 
@@ -126,15 +109,189 @@
                     <li>Desplegué la infraestructura en <strong>Oracle Cloud (OCI)</strong> con Nginx como proxy inverso y credenciales gestionadas por variables de entorno.</li>
                 </ul>
 
-                <ul class="project-tech-list" aria-label="Stack utilizado">
-                    <li><i class="fa-brands fa-java" aria-hidden="true"></i> Java 17</li>
-                    <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Spring Boot</li>
-                    <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Spring Security</li>
-                    <li><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</li>
-                    <li><i class="fa-brands fa-python" aria-hidden="true"></i> FastAPI</li>
-                    <li><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</li>
-                    <li><i class="fa-solid fa-cloud" aria-hidden="true"></i> Oracle Cloud</li>
-                </ul>
+                <a class="case-link" href="#caso-quinay">Leer el caso de estudio <i class="fa-solid fa-arrow-down" aria-hidden="true"></i></a>
+            </article>
+        </section>
+
+        <section id="casos" class="section" aria-labelledby="cases-title">
+            <div class="section-heading">
+                <p class="eyebrow">Trabajo aplicado</p>
+                <h2 id="cases-title">Casos de estudio</h2>
+                <p class="section-intro">Cada caso explica el problema, las decisiones técnicas y por qué las tomé. El código y las demos están enlazados.</p>
+            </div>
+
+            <!-- Caso 1: Quinay Sistemas -->
+            <article id="caso-quinay" class="case-study">
+                <header class="case-header">
+                    <p class="project-kicker">Producción · ERP corporativo</p>
+                    <h3>Quinay Sistemas — ERP web corporativo</h3>
+                    <p class="case-lead">Migración de la operación financiera y administrativa de una empresa desde Excel a un sistema web modular, seguro y auditable.</p>
+                </header>
+
+                <dl class="case-summary">
+                    <div><dt>Rol</dt><dd>Responsable técnico (diseño, desarrollo y despliegue)</dd></div>
+                    <div><dt>Contexto</dt><dd>Prácticas en QUINA LOUNGE SRL · 2026</dd></div>
+                    <div><dt>Stack</dt><dd>Spring Boot, PostgreSQL, Flyway, FastAPI, OCI</dd></div>
+                    <div><dt>Resultado</dt><dd>13 módulos en producción que reemplazaron las planillas de Excel</dd></div>
+                </dl>
+
+                <div class="case-body">
+                    <div class="case-block">
+                        <h4>Problema</h4>
+                        <p>Tesorería, pagos a proveedores, mantenimiento y documentos vivían en hojas de Excel: sin control de quién modificaba qué, sin aprobaciones y con cierres de caja manuales.</p>
+                    </div>
+                    <div class="case-block">
+                        <h4>Solución</h4>
+                        <p>Un ERP con módulos por dominio (Caja Mayor, Caja por Turno, Cuadro de Pagos, Mantenimiento, Recursos, Auditoría), permisos por sistema y módulo, reportes PDF/Excel y analítica predictiva.</p>
+                    </div>
+                </div>
+
+                <div class="case-architecture" aria-label="Arquitectura">
+                    <span class="arch-node">Navegador</span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span class="arch-node">Nginx · OCI</span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span class="arch-node arch-main">Spring Boot<small>13 módulos</small></span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span class="arch-node">PostgreSQL<small>Flyway</small></span>
+                    <span class="arch-node arch-side">FastAPI + Random Forest<small>Railway</small></span>
+                </div>
+
+                <div class="case-block">
+                    <h4>Decisiones técnicas</h4>
+                    <ul class="case-decisions">
+                        <li><strong>Monolito modular, no microservicios.</strong> Con un solo desarrollador y un solo cliente, un despliegue único es más simple de operar; los módulos separados por dominio permiten extraerlos después si crece.</li>
+                        <li><strong>La IA como servicio aparte en Python.</strong> El modelo usa Pandas y Scikit-Learn, que viven mejor en Python; aislarlo evita mezclar runtimes y permite desplegarlo por separado.</li>
+                        <li><strong>Permisos granulares con evaluadores propios.</strong> Los roles fijos no alcanzaban: cada usuario necesita permisos distintos por sistema y módulo, validados con <code>@PreAuthorize</code>.</li>
+                        <li><strong>Migraciones versionadas con Flyway.</strong> Cada cambio de base queda registrado y se aplica igual en desarrollo y producción.</li>
+                    </ul>
+                </div>
+
+                <div class="case-footer">
+                    <p class="case-reflection"><strong>Qué mejoraría:</strong> más pruebas de integración automatizadas y métricas de uso para medir el ahorro de tiempo frente al Excel.</p>
+                    <span class="case-note"><i class="fa-solid fa-lock" aria-hidden="true"></i> Código privado de la empresa</span>
+                </div>
+            </article>
+
+            <!-- Caso 2: POS SaaS -->
+            <article id="caso-pos" class="case-study">
+                <header class="case-header">
+                    <p class="project-kicker">SaaS · Pagos · IA</p>
+                    <h3>POS SaaS Multi-Tenant + IA</h3>
+                    <p class="case-lead">Punto de venta en la nube donde varias empresas comparten una sola instancia sin ver datos ajenos.</p>
+                </header>
+
+                <dl class="case-summary">
+                    <div><dt>Rol</dt><dd>Desarrollo completo (proyecto personal)</dd></div>
+                    <div><dt>Fecha</dt><dd>Jun – Ago 2026</dd></div>
+                    <div><dt>Stack</dt><dd>Spring Boot, PostgreSQL, Gemini, Mercado Pago, Niubiz</dd></div>
+                    <div><dt>Resultado</dt><dd>Ventas, cobros QR, OCR y modo offline en una sola app</dd></div>
+                </dl>
+
+                <div class="case-body">
+                    <div class="case-block">
+                        <h4>Problema</h4>
+                        <p>Los negocios pequeños separan caja, inventario, cobros y reportes en herramientas distintas, y pierden ventas cuando se cae internet.</p>
+                    </div>
+                    <div class="case-block">
+                        <h4>Solución</h4>
+                        <p>Un SaaS multiempresa con ventas, inventario, cobros QR confirmados por webhooks, OCR de facturas y analítica con Gemini, y una cola offline para ventas en efectivo.</p>
+                    </div>
+                </div>
+
+                <div class="case-architecture" aria-label="Arquitectura">
+                    <span class="arch-node">Navegador<small>cola offline</small></span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span class="arch-node arch-main">Spring Boot<small>tenant por empresaId</small></span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                    <span class="arch-node">PostgreSQL</span>
+                    <span class="arch-node arch-side">Mercado Pago · Niubiz · Gemini</span>
+                </div>
+
+                <div class="case-block">
+                    <h4>Decisiones técnicas</h4>
+                    <ul class="case-decisions">
+                        <li><strong>Multi-tenant por discriminador.</strong> Una base y un despliegue para todos; la empresa se toma del usuario autenticado, nunca de un parámetro del cliente.</li>
+                        <li><strong>Pasarelas con Strategy + Factory.</strong> Agregar una pasarela nueva es crear una clase, sin tocar el flujo de venta.</li>
+                        <li><strong>El pago se confirma por webhook.</strong> La venta cambia de estado cuando la pasarela lo confirma, no cuando el cliente dice que pagó.</li>
+                    </ul>
+                </div>
+
+                <div class="case-footer">
+                    <p class="case-reflection"><strong>Qué mejoraría:</strong> verificar la firma de los webhooks, migraciones con Flyway y pruebas con Testcontainers.</p>
+                    <div class="case-actions">
+                        <a class="btn btn-secondary" href="https://github.com/PrzStkJs/POS-SaaS-Multi-Tenant" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Ver código</a>
+                        <button class="btn btn-primary js-open-video" type="button" data-video="https://player.vimeo.com/video/1215131349" data-title="POS SaaS Multi-Tenant + IA"><i class="fa-solid fa-play" aria-hidden="true"></i> Ver demo</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Caso 3: API Bancaria -->
+            <article id="caso-banca" class="case-study">
+                <header class="case-header">
+                    <p class="project-kicker">Banca · Seguridad · API REST</p>
+                    <h3>API Bancaria y Cliente de Escritorio (Simulación BCP)</h3>
+                    <p class="case-lead">Operaciones sensibles —transferencias, depósitos y retiros— sin exponer datos ni mezclar permisos.</p>
+                </header>
+
+                <dl class="case-summary">
+                    <div><dt>Rol</dt><dd>Diseño de base de datos y backend</dd></div>
+                    <div><dt>Fecha</dt><dd>Feb – Mar 2026</dd></div>
+                    <div><dt>Stack</dt><dd>Spring Boot, Spring Security, JWT, Oracle, Java Swing</dd></div>
+                    <div><dt>Resultado</dt><dd>Base Oracle de 38 tablas normalizada y documentada</dd></div>
+                </dl>
+
+                <div class="case-block">
+                    <h4>Decisiones técnicas</h4>
+                    <ul class="case-decisions">
+                        <li><strong>Autenticación stateless con JWT.</strong> El cliente de escritorio no mantiene sesión en el servidor y cada petición se valida por sí sola.</li>
+                        <li><strong>Normalización antes que atajos.</strong> Diseñé las 38 tablas desde cero para evitar datos duplicados en operaciones de dinero.</li>
+                        <li><strong>Consultas dinámicas con QueryDSL.</strong> Filtros combinables y tipados en lugar de concatenar SQL.</li>
+                    </ul>
+                </div>
+
+                <div class="case-footer">
+                    <p class="case-reflection"><strong>Qué mejoraría:</strong> pruebas automatizadas de las transacciones y un registro de auditoría por operación.</p>
+                    <div class="case-actions">
+                        <a class="btn btn-secondary" href="https://github.com/PrzStkJs/BCP-GEST" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Ver código</a>
+                        <a class="btn btn-secondary" href="https://drive.google.com/file/d/1jeDdmWNEOcMaNMQBcXqHyaF2iIkmuKv7/view?usp=sharing" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Documentación</a>
+                        <button class="btn btn-primary js-open-video" type="button" data-video="https://player.vimeo.com/video/1215087415" data-title="API Bancaria y Cliente de Escritorio"><i class="fa-solid fa-play" aria-hidden="true"></i> Ver demo</button>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Caso 4: PCM -->
+            <article id="caso-pcm" class="case-study">
+                <header class="case-header">
+                    <p class="project-kicker">Sector público · Control de accesos</p>
+                    <h3>Sistema de Gestión de Visitas (PCM)</h3>
+                    <p class="case-lead">Registro, autorización y trazabilidad de visitas en sedes institucionales.</p>
+                </header>
+
+                <dl class="case-summary">
+                    <div><dt>Rol</dt><dd>Modelado UML y desarrollo</dd></div>
+                    <div><dt>Tipo</dt><dd>Proyecto académico</dd></div>
+                    <div><dt>Stack</dt><dd>PHP, Laravel, Blade, PostgreSQL</dd></div>
+                    <div><dt>Resultado</dt><dd>Ingreso más rápido con lector de DNI integrado</dd></div>
+                </dl>
+
+                <div class="case-block">
+                    <h4>Decisiones técnicas</h4>
+                    <ul class="case-decisions">
+                        <li><strong>Diseñar antes de programar.</strong> 13 diagramas UML (clases, casos de uso, despliegue) antes de escribir código.</li>
+                        <li><strong>Lector de DNI físico.</strong> Elimina el tipeo manual en la recepción y reduce errores de registro.</li>
+                        <li><strong>Flujo de autorización por roles.</strong> Cada visita pasa por quien debe aprobarla, con reportes de visitas y acompañantes.</li>
+                    </ul>
+                </div>
+
+                <div class="case-footer">
+                    <p class="case-reflection"><strong>Qué mejoraría:</strong> pruebas automatizadas y despliegue en contenedores.</p>
+                    <div class="case-actions">
+                        <a class="btn btn-secondary" href="https://github.com/PrzStkJs/proyecto_wb" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> Ver código</a>
+                        <a class="btn btn-secondary" href="https://drive.google.com/file/d/1XGk6mxW7u6mM_MZdWpT2FydfdNWpyv15/view?usp=sharing" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Documentación</a>
+                        <button class="btn btn-primary js-open-video" type="button" data-video="https://player.vimeo.com/video/1215098763" data-title="Sistema de Gestión de Visitas (PCM)"><i class="fa-solid fa-play" aria-hidden="true"></i> Ver demo</button>
+                    </div>
+                </div>
             </article>
         </section>
 
@@ -144,116 +301,55 @@
                 <h2 id="tech-title">Stack tecnológico</h2>
             </div>
 
-            <div class="tech-board">
-                <article class="tech-group">
-                    <h3>Frontend</h3>
-                    <div class="tech-icons" aria-label="Tecnologías frontend">
-                        <div class="tech-icon"><i class="devicon-html5-plain colored" aria-hidden="true"></i><span>HTML</span></div>
-                        <div class="tech-icon"><i class="devicon-css3-plain colored" aria-hidden="true"></i><span>CSS</span></div>
-                        <div class="tech-icon"><i class="devicon-javascript-plain colored" aria-hidden="true"></i><span>JavaScript</span></div>
-                        <div class="tech-icon"><i class="devicon-bootstrap-plain colored" aria-hidden="true"></i><span>Bootstrap</span></div>
-                        <div class="tech-icon"><i class="devicon-thymeleaf-plain colored" aria-hidden="true"></i><span>Thymeleaf</span></div>
-                    </div>
-                </article>
-
-                <article class="tech-group">
-                    <h3>Backend</h3>
-                    <div class="tech-icons" aria-label="Tecnologías backend">
-                        <div class="tech-icon"><i class="devicon-java-plain colored" aria-hidden="true"></i><span>Java</span></div>
-                        <div class="tech-icon"><i class="devicon-spring-original colored" aria-hidden="true"></i><span>Spring Boot</span></div>
-                        <div class="tech-icon"><i class="devicon-php-plain colored" aria-hidden="true"></i><span>PHP</span></div>
-                        <div class="tech-icon"><i class="devicon-laravel-original colored" aria-hidden="true"></i><span>Laravel</span></div>
-                        <div class="tech-icon"><i class="devicon-python-plain colored" aria-hidden="true"></i><span>Python</span></div>
-                        <div class="tech-icon"><i class="devicon-fastapi-plain colored" aria-hidden="true"></i><span>FastAPI</span></div>
-                        <div class="tech-icon"><i class="devicon-maven-plain colored" aria-hidden="true"></i><span>Maven</span></div>
-                        <div class="tech-icon"><i class="devicon-hibernate-plain colored" aria-hidden="true"></i><span>Hibernate</span></div>
-                    </div>
-                </article>
-
-                <article class="tech-group">
-                    <h3>Bases de datos</h3>
-                    <div class="tech-icons" aria-label="Bases de datos">
-                        <div class="tech-icon"><i class="devicon-postgresql-plain colored" aria-hidden="true"></i><span>PostgreSQL</span></div>
-                        <div class="tech-icon"><i class="devicon-oracle-original colored" aria-hidden="true"></i><span>Oracle DB</span></div>
-                        <div class="tech-icon"><i class="devicon-mysql-original colored" aria-hidden="true"></i><span>MySQL</span></div>
-                        <div class="tech-icon"><i class="devicon-mongodb-plain colored" aria-hidden="true"></i><span>MongoDB</span></div>
-                    </div>
-                </article>
-
-                <article class="tech-group">
-                    <h3>Cloud y DevOps</h3>
-                    <div class="tech-icons" aria-label="Cloud y DevOps">
-                        <div class="tech-icon"><i class="devicon-oracle-original colored" aria-hidden="true"></i><span>Oracle Cloud</span></div>
-                        <div class="tech-icon"><i class="devicon-docker-plain colored" aria-hidden="true"></i><span>Docker</span></div>
-                        <div class="tech-icon"><i class="devicon-nginx-original colored" aria-hidden="true"></i><span>Nginx</span></div>
-                        <div class="tech-icon"><i class="devicon-supabase-plain colored" aria-hidden="true"></i><span>Supabase</span></div>
-                        <div class="tech-icon"><i class="devicon-linux-plain" aria-hidden="true"></i><span>Linux</span></div>
-                    </div>
-                </article>
-
-                <article class="tech-group">
-                    <h3>Herramientas y Arquitectura</h3>
-                    <div class="tech-icons" aria-label="Herramientas de desarrollo">
-                        <div class="tech-icon"><i class="devicon-git-plain colored" aria-hidden="true"></i><span>Git</span></div>
-                        <div class="tech-icon"><i class="devicon-github-original" aria-hidden="true"></i><span>GitHub</span></div>
-                        <div class="tech-icon"><i class="devicon-postman-plain colored" aria-hidden="true"></i><span>Postman</span></div>
-                        <div class="tech-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i><span>UML</span></div>
-                        <div class="tech-icon"><i class="devicon-swagger-plain colored" aria-hidden="true"></i><span>Swagger</span></div>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <section id="proyectos" class="section" aria-labelledby="projects-title">
-            <div class="section-heading">
-                <p class="eyebrow">Trabajo aplicado</p>
-                <h2 id="projects-title">Proyectos destacados</h2>
-            </div>
-
-            <div class="projects-grid">
-                <article class="project-card" tabindex="0" role="button" data-project-id="pos" data-github="https://github.com/PrzStkJs/POS-SaaS-Multi-Tenant" data-docs="" aria-label="Abrir detalles del proyecto SaaS POS Multi-Tenant">
-                    <p class="project-kicker">SaaS · Backend · Pagos</p>
-                    <h3>SaaS POS Multi-Tenant + IA</h3>
-                    <p>
-                        Punto de venta en la nube para negocios pequeños, con inventario, caja, pagos QR, analítica asistida por IA y modo offline parcial.
-                    </p>
-                    <ul class="project-tech-list" aria-label="Stack principal">
-                        <li><i class="fa-brands fa-java" aria-hidden="true"></i> Java 17</li>
-                        <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Spring Boot</li>
-                        <li><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</li>
-                        <li><i class="fa-brands fa-docker" aria-hidden="true"></i> Docker</li>
-                    </ul>
-                    <span class="project-link">Ver detalle <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
-                </article>
-
-                <article class="project-card" tabindex="0" role="button" data-project-id="bcp" data-github="https://github.com/PrzStkJs/BCP-GEST" data-docs="https://drive.google.com/file/d/1jeDdmWNEOcMaNMQBcXqHyaF2iIkmuKv7/view?usp=sharing" aria-label="Abrir detalles del proyecto bancario BCP">
-                    <p class="project-kicker">Banca · Seguridad · API REST</p>
-                    <h3>API Bancaria y Cliente de Escritorio</h3>
-                    <p>
-                        Simulación bancaria cliente-servidor con transacciones, autenticación JWT, roles administrativos y base de datos Oracle.
-                    </p>
-                    <ul class="project-tech-list" aria-label="Stack principal">
-                        <li><i class="fa-brands fa-java" aria-hidden="true"></i> Java 21</li>
-                        <li><i class="fa-solid fa-display" aria-hidden="true"></i> Java Swing</li>
+            <div class="stack-grid">
+                <article class="stack-group">
+                    <h3><i class="fa-solid fa-server" aria-hidden="true"></i> Backend</h3>
+                    <ul class="stack-list">
+                        <li><i class="devicon-java-plain colored" aria-hidden="true"></i> Java 17</li>
+                        <li><i class="devicon-spring-original colored" aria-hidden="true"></i> Spring Boot</li>
                         <li><i class="fa-solid fa-shield-halved" aria-hidden="true"></i> Spring Security</li>
-                        <li><i class="fa-solid fa-database" aria-hidden="true"></i> Oracle DB</li>
+                        <li><i class="devicon-hibernate-plain colored" aria-hidden="true"></i> JPA / Hibernate</li>
+                        <li><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> QueryDSL</li>
+                        <li><i class="devicon-python-plain colored" aria-hidden="true"></i> Python</li>
+                        <li><i class="devicon-fastapi-plain colored" aria-hidden="true"></i> FastAPI</li>
+                        <li><i class="devicon-laravel-original colored" aria-hidden="true"></i> Laravel</li>
                     </ul>
-                    <span class="project-link">Ver detalle <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
                 </article>
 
-                <article class="project-card" tabindex="0" role="button" data-project-id="pcm" data-github="https://github.com/PrzStkJs/proyecto_wb" data-docs="https://drive.google.com/file/d/1XGk6mxW7u6mM_MZdWpT2FydfdNWpyv15/view?usp=sharing" aria-label="Abrir detalles del proyecto de gestión de visitas PCM">
-                    <p class="project-kicker">Laravel · Control de accesos</p>
-                    <h3>Sistema de Gestión de Visitas (PCM)</h3>
-                    <p>
-                        Plataforma web para registrar, autorizar y monitorear visitas institucionales, con reportes, roles y flujo de verificación.
-                    </p>
-                    <ul class="project-tech-list" aria-label="Stack principal">
-                        <li><i class="fa-brands fa-php" aria-hidden="true"></i> PHP</li>
-                        <li><i class="fa-brands fa-laravel" aria-hidden="true"></i> Laravel</li>
-                        <li><i class="fa-solid fa-database" aria-hidden="true"></i> PostgreSQL</li>
-                        <li><i class="fa-solid fa-code" aria-hidden="true"></i> Blade</li>
+                <article class="stack-group">
+                    <h3><i class="fa-solid fa-database" aria-hidden="true"></i> Datos e IA</h3>
+                    <ul class="stack-list">
+                        <li><i class="devicon-postgresql-plain colored" aria-hidden="true"></i> PostgreSQL</li>
+                        <li><i class="fa-solid fa-database" aria-hidden="true"></i> Oracle Database</li>
+                        <li><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Flyway</li>
+                        <li><i class="fa-solid fa-table" aria-hidden="true"></i> Pandas</li>
+                        <li><i class="devicon-scikitlearn-plain colored" aria-hidden="true"></i> Scikit-Learn</li>
+                        <li><i class="fa-solid fa-brain" aria-hidden="true"></i> LLMs (Gemini)</li>
                     </ul>
-                    <span class="project-link">Ver detalle <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+                </article>
+
+                <article class="stack-group">
+                    <h3><i class="fa-solid fa-cloud" aria-hidden="true"></i> Cloud y DevOps</h3>
+                    <ul class="stack-list">
+                        <li><i class="fa-solid fa-cloud" aria-hidden="true"></i> Oracle Cloud (OCI)</li>
+                        <li><i class="devicon-docker-plain colored" aria-hidden="true"></i> Docker</li>
+                        <li><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Nginx</li>
+                        <li><i class="devicon-supabase-plain colored" aria-hidden="true"></i> Supabase</li>
+                        <li><i class="devicon-linux-plain" aria-hidden="true"></i> Linux (Red Hat)</li>
+                        <li><i class="devicon-githubactions-plain colored" aria-hidden="true"></i> GitHub Actions</li>
+                    </ul>
+                </article>
+
+                <article class="stack-group">
+                    <h3><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Diseño y herramientas</h3>
+                    <ul class="stack-list">
+                        <li><i class="fa-solid fa-sitemap" aria-hidden="true"></i> UML</li>
+                        <li><i class="fa-solid fa-plug" aria-hidden="true"></i> APIs REST</li>
+                        <li><i class="devicon-swagger-plain colored" aria-hidden="true"></i> Swagger / OpenAPI</li>
+                        <li><i class="devicon-git-plain colored" aria-hidden="true"></i> Git</li>
+                        <li><i class="devicon-postman-plain colored" aria-hidden="true"></i> Postman</li>
+                        <li><i class="fa-solid fa-leaf" aria-hidden="true"></i> Thymeleaf</li>
+                    </ul>
                 </article>
             </div>
         </section>
@@ -268,7 +364,7 @@
                 <article class="education-item">
                     <span>En curso</span>
                     <h3>Ingeniería de Software con IA</h3>
-                    <p>SENATI · 4to ciclo · 2025 - presente</p>
+                    <p>SENATI · 2025 – presente</p>
                 </article>
                 <article class="education-item">
                     <span>Certificaciones</span>
@@ -282,52 +378,45 @@
                 </article>
             </div>
         </section>
+
+        <section id="contacto" class="section contact-section" aria-labelledby="contact-title">
+            <div class="contact-card">
+                <p class="eyebrow">Contacto</p>
+                <h2 id="contact-title">¿Buscas un desarrollador backend?</h2>
+                <p>Estoy abierto a oportunidades como Backend Developer con Java, Spring Boot o Python. Escríbeme y te respondo pronto.</p>
+                <div class="hero-cta">
+                    <button class="btn btn-primary js-copy-email" type="button">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        Copiar correo
+                    </button>
+                    <a class="btn btn-secondary" href="https://www.linkedin.com/in/alexander-perez-b154683b1" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-linkedin" aria-hidden="true"></i>
+                        LinkedIn
+                    </a>
+                    <a class="btn btn-secondary" href="Cv_Jesus_Alexander_Perez.pdf" download="Cv_Jesus_Alexander_Perez.pdf">
+                        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+                        CV en PDF
+                    </a>
+                </div>
+                <p class="contact-email">jesu123456789pere@gmail.com</p>
+            </div>
+        </section>
     </main>
 
-    <dialog id="project-modal" aria-labelledby="modal-title">
+    <footer class="site-footer">
+        <p>© 2026 Jesús Pérez · Lima, Perú</p>
+    </footer>
+
+    <dialog id="video-modal" aria-labelledby="video-title">
         <div class="modal-shell">
-            <button class="close-modal icon-button" type="button" aria-label="Cerrar modal">
+            <button class="close-modal icon-button" type="button" aria-label="Cerrar video">
                 <i class="fa-solid fa-xmark" aria-hidden="true"></i>
             </button>
-
             <div class="video-frame">
                 <iframe id="modal-video" src="" allow="autoplay; fullscreen; picture-in-picture" title="Demostración del proyecto"></iframe>
             </div>
-
             <div class="modal-body">
-                <p id="modal-kicker" class="project-kicker"></p>
-                <h3 id="modal-title"></h3>
-
-                <div class="modal-section">
-                    <h4><i class="fa-solid fa-triangle-exclamation" aria-hidden="true"></i> Problema</h4>
-                    <p id="modal-problem"></p>
-                </div>
-
-                <div class="modal-section">
-                    <h4><i class="fa-solid fa-lightbulb" aria-hidden="true"></i> Solución</h4>
-                    <p id="modal-solution"></p>
-                </div>
-
-                <div class="modal-section">
-                    <h4><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Tecnologías</h4>
-                    <ul id="modal-tech" class="modal-tech-list"></ul>
-                </div>
-
-                <div class="modal-section" id="modal-engineering-section">
-                    <h4><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Análisis y diseño</h4>
-                    <ul id="modal-engineering" class="modal-tech-list"></ul>
-                </div>
-
-                <div class="modal-actions">
-                    <a class="btn btn-secondary" id="modal-github" href="#" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i>
-                        Ver código
-                    </a>
-                    <a class="btn btn-primary" id="modal-docs" href="#" target="_blank" rel="noopener noreferrer">
-                        <i class="fa-solid fa-book-open" aria-hidden="true"></i>
-                        Documentación
-                    </a>
-                </div>
+                <h3 id="video-title"></h3>
             </div>
         </div>
     </dialog>
@@ -337,6 +426,6 @@
         <span id="toast-message">Correo copiado</span>
     </div>
 
-    <script src="script.js"></script>
+    <script src="script.js?v=2"></script>
 </body>
 </html>

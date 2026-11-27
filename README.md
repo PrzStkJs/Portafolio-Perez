@@ -6,8 +6,9 @@ Portafolio personal de **Jesús Pérez**, Backend Developer (Java / Spring Boot 
 
 ## Contenido
 
-- Perfil, experiencia profesional y stack tecnológico.
-- Proyectos con video demo, problema, solución y enlace al código.
+- Experiencia profesional con métricas.
+- Cuatro casos de estudio con problema, solución, arquitectura, decisiones técnicas y qué mejoraría, más enlaces al código y video demo.
+- Stack tecnológico, formación y contacto.
 - CV descargable en PDF.
 
 ## Tecnologías
@@ -20,7 +21,9 @@ HTML, CSS y JavaScript sin frameworks, publicado con GitHub Pages.
 index.html                    # Contenido de la página
 styles.css                    # Estilos generales
 experience.css                # Estilos de la sección Experiencia
-script.js                     # Modal de proyectos y copia del correo
+case-studies.css              # Hero y casos de estudio
+stack-contact.css             # Stack, contacto y pie de página
+script.js                     # Video de demos y copia del correo
 Cv_Jesus_Alexander_Perez.pdf  # CV descargable
 ```
 
